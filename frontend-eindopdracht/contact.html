@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <body>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="/images/Screenshot 2025-09-28 214133.png" alt="Logo">
+                </a>
+            </div>
+            <a href="#" target="_blank">Link</a>
+            <a href="#" target="_blank">Link</a>
+            <a href="#" target="_blank">Link</a>
+            <a href="#" target="_blank">Link</a>
+            <a href="#" target="_blank">Link</a>
+        </nav>
+
+        <div class="center-container">
+            <section>
+                <h1>Contactformulier</h1>
+            </section>
+        </div>
+
+        <main>
+            <form action="#" method="POST">
+                <div class="center-container">
+                    <label for="first name">Voornaam</label>
+                    <input type="text" name="name" id="name" required placeholder="Voornaam" />
+                </div>
+
+                <div class="center-container">
+                    <label for="last name">Achternaam</label>
+                    <input type="text" name="name" id="name" required placeholder="Achternaam" />
+                </div>
+
+                <div class="center-container">
+                    <label for="email">E-mail</label>
+                    <input type="text" name="email" id="email" required placeholder="E-mail" />
+                </div>
+
+                <div class="center-container">
+                    <label for="city">Woonplaats</label>
+                    <input type="text" name="city" id="city" required placeholder="Woonplaats" />
+                </div>
+
+                <div class="center-container">
+                    <label for="birthdate">Geboortedatum</label>
+                    <input type="date" name="birthdate" id="birthdate" required="birthdate" />
+                </div>
+
+                <div class="center-container">
+                    <label for="send-to">Onderwerp</label>
+                    <select id="send-to" name="send-to" required>
+                        <option value="" disabled selected>Kies onderwerp van het bericht...</option>
+                        <option value="0">Algemeen</option>
+                        <option value="1">Bedrijf</option>
+                        <option value="2">Dringend</option>
+                    </select>
+                </div>
+
+                <div class="center-container">
+                    <div class="radio">
+                        <label for="category">Inschrijven voor niewsbrief?</label>
+                        <div>
+                            <input type="radio" id="yes" name="category" value="general" />
+                            <label for="category">Ja</label>
+                        </div>
+
+                        <div>
+                            <input type="radio" id="programming" name="category" value="prg" />
+                            <label for="category">Nee</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <label for="question">Bericht</label>
+                        <input type="text" name="question" id="question" required />
+                    </div>
+
+                    <div class="checkbox">
+                        <input type="checkbox" id="checkbox" name="checkbox" value="checkbox" />
+                        <label for="checkbox">Ik ga akkoord met de algemene voorwaarden</label>
+                    </div>
+
+                    <div class="button">
+                        <button type="submit" name="submit-button">Verzenden</button>
+                    </div>
+
+            </form>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Bedrijfsnaam</p>
+            <nav>
+                <a href="#">Privacyverklaring</a>
+                <a href="#">Algemene voorwaarden</a> <a href="#">Cookiebeleid</a>
+                <a href="#">Contact</a>
+            </nav>
+        </footer>
+
+    </body>
+
+    </html>
+</body>
+
+</html>
