@@ -1,0 +1,116 @@
+/* * {
+    box-sizing: border-box;
+} */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+/* Navigatiebalk */
+
+nav {
+    display: flex;
+    margin-left: 250px;
+    justify-content: left;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+nav a {
+    padding: 30px 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+nav a:hover {
+    background-color: #4a6d85;
+    color: white;
+}
+
+/* Header sectie */
+.home {
+    background-color: #95a3b6;
+    color: black;
+    padding: 50px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 20px auto;
+    max-width: 900px;
+}
+
+.home h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.home p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* Recepten sectie */
+.recepten {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.recepten h2 {
+    font-size: 2.25rem;
+    margin-bottom: 20px;
+}
+
+.recepten-grid {
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+}
+
+.recept-card {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.recept-card img {
+    width: 150px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.recept-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.75rem;
+}
+
+.recept-card p {
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.button {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 3px solid #4a6d85;
+    background-color: #4a6d85;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.button:hover {
+    background-color: white;
+    color: #4a6d85;
+}
